@@ -1,0 +1,31 @@
+case_id,issue_type,status,findings
+VLAN-01,VLAN,No deterministic finding,
+VLAN-02,VLAN,Finding detected,Possible VLAN assignment or trunk allowed-list problem.
+VLAN-03,VLAN,Finding detected,Required VLAN may not exist on the switch.
+VLAN-04,VLAN,No deterministic finding,
+GW-01,Gateway,Finding detected,Verify that the configured default gateway matches the router interface.
+GW-02,Gateway,Finding detected,Default gateway is missing.
+GW-03,Gateway,Finding detected,Verify that the configured default gateway matches the router interface. | Subnet mask should be verified because an incorrect mask can affect local/remote classification.
+GW-04,Gateway,Finding detected,Verify that the configured default gateway matches the router interface.
+DHCP-01,DHCP,Finding detected,APIPA address detected. DHCP service or DHCP reachability should be checked.
+DHCP-02,DHCP,No deterministic finding,
+DHCP-03,DHCP,Finding detected,DHCP pool has no remaining addresses.
+DHCP-04,DHCP,Finding detected,DHCP relay/helper configuration appears to be missing.
+DNS-01,DNS,Finding detected,DNS request timed out. Verify DNS server reachability and service status.
+DNS-02,DNS,Finding detected,Configured DNS server should be verified.
+DNS-03,DNS,Finding detected,DNS record should be checked for an incorrect IP address.
+ROUTE-01,Routing,Finding detected,Destination network is missing from the routing table.
+ROUTE-02,Routing,Finding detected,Destination network is missing from the routing table. | A route to the destination network should be verified.
+ROUTE-03,Routing,Finding detected,Destination network is missing from the routing table.
+ROUTE-04,Routing,Finding detected,Configured next-hop address should be verified.
+ACL-01,ACL,Finding detected,An ACL deny statement may be blocking the traffic.
+ACL-02,ACL,Finding detected,Required restrictive ACL rule may be missing.
+ACL-03,ACL,Finding detected,Required management access may not be permitted by the ACL.
+NAT-01,NAT,Finding detected,No NAT translations are currently visible.
+NAT-02,NAT,Finding detected,NAT ACL should be checked against the actual inside subnet.
+NAT-03,NAT,Finding detected,WAN interface may be missing the NAT outside role.
+WIFI-01,Wireless,Finding detected,Wireless security credentials do not match.
+WIFI-02,Wireless,No deterministic finding,
+WIFI-03,Wireless,Finding detected,Channel interference may be affecting wireless connectivity.
+IF-01,Interface,Finding detected,Switch interface appears to be administratively disabled.
+IF-02,Interface,Finding detected,Router interface is administratively down.
